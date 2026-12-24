@@ -218,10 +218,10 @@ body::before {
 
 .hero-cutout {
   position: absolute;
-  left: 66%;
-  top: 60%;
-  transform: translate(-50%, -50%) rotate(-2deg);
-  height: 60vh;
+  right: 10%;
+  top: 55%;
+  transform: translateY(-50%) rotate(-2deg);
+  height: 78vh;
   width: auto;
   z-index: 3;
   filter: drop-shadow(0 20px 35px rgba(0, 0, 0, 0.22));
@@ -229,8 +229,8 @@ body::before {
 }
 
 @keyframes cutoutIn {
-  from { transform: translate(-50%, -50%) rotate(-2deg) scale(0); opacity: 0; }
-  to   { transform: translate(-50%, -50%) rotate(-2deg) scale(1); opacity: 1; }
+  from { transform: translateY(-50%) rotate(-2deg) scale(0); opacity: 0; }
+  to   { transform: translateY(-50%) rotate(-2deg) scale(1); opacity: 1; }
 }
 
 .hero-tag {
@@ -807,6 +807,7 @@ body.loaded .hero-title .line > span { transform: translateY(0); }
     left: auto;
     right: auto;
     top: auto;
+    bottom: auto;
     transform: rotate(-3deg);
     height: 46vh;
     width: auto;
