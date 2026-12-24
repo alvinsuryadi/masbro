@@ -3,24 +3,21 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Profil MASBRO — Tentang, jual beli online, pengalaman, dan testimoni">
+  <meta name="description" content="MASBRO — Profil">
   <title>MASBRO — Profil</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=20">
+  <link rel="stylesheet" href="css/style.css?v=21">
 </head>
 <body>
 
-  <!-- Preloader -->
   <div class="preloader" id="preloader">
     <span class="preloader-text">MASBRO</span>
   </div>
 
-  <!-- Custom cursor -->
   <div class="cursor" id="cursor"></div>
 
-  <!-- Nav -->
   <header class="nav" id="nav">
     <a href="#top" class="nav-logo">MASBRO<span>©</span></a>
     <nav class="nav-menu">
@@ -35,7 +32,7 @@
     </button>
   </header>
 
-  <!-- Hero -->
+  <!-- 1. HERO: teks kiri, visual kanan dengan glow merah -->
   <section class="hero" id="top">
     <div class="hero-text">
       <p class="hero-tag reveal">Halo, saya</p>
@@ -44,40 +41,25 @@
           <span class="line"><span>MAS</span></span>
           <span class="line"><span>BRO<span class="dot">.</span></span></span>
         </h1>
-        <img class="hero-cutout" src="assets/denganistri.png" alt="Foto profil" fetchpriority="high">
       </div>
       <p class="hero-desc reveal">Deskripsi singkat — siapa Anda dan apa yang Anda tawarkan.</p>
     </div>
+    <img class="hero-cutout" src="assets/denganistri.png" alt="Foto profil" fetchpriority="high">
     <a href="#profil" class="scroll-hint reveal">
       <span>Scroll</span>
       <svg width="16" height="24" viewBox="0 0 16 24" fill="none"><path d="M8 0v20M3 15l5 5 5-5" stroke="currentColor" stroke-width="2"/></svg>
     </a>
   </section>
 
-  <!-- Profil -->
-  <section class="profil section" id="profil">
-    <div class="section-head reveal">
-      <span class="section-index">01</span>
-      <h2>Tentang<br>Saya</h2>
-    </div>
-    <div class="profil-body">
-      <p class="profil-big reveal">
-        Paragraf pembuka tentang diri Anda — latar belakang, kepribadian, dan hal yang paling Anda cintai.
-      </p>
-      <div class="profil-cols">
-        <p class="reveal">Detail pribadi: nama lengkap, tempat/tanggal lahir, pendidikan, domisili, dan kontak.</p>
-        <p class="reveal">Cerita singkat perjalanan hidup, hobi, dan apa yang sedang Anda kerjakan sekarang.</p>
-      </div>
-      <div class="profil-foto reveal">
-        <img src="assets/pantai.jpg" alt="Foto kegiatan" loading="lazy">
-      </div>
-    </div>
+  <!-- 2. INTRO: baris teks -->
+  <section class="intro section">
+    <p class="intro-text reveal">Paragraf pembuka tentang diri Anda — latar belakang, kepribadian, dan hal yang paling Anda cintai. Cerita singkat perjalanan hidup dan apa yang sedang dikerjakan sekarang.</p>
   </section>
 
-  <!-- Jualan -->
-  <section class="jualan section section-dark" id="jualan">
+  <!-- 3. KARTU: grid produk/jasa -->
+  <section class="jualan section" id="jualan">
     <div class="section-head reveal">
-      <span class="section-index">02</span>
+      <span class="section-index">01</span>
       <h2>Jual<br>Beli</h2>
     </div>
     <p class="section-sub reveal">Produk atau jasa yang saya tawarkan — harga bisa nego.</p>
@@ -117,7 +99,23 @@
     </div>
   </section>
 
-  <!-- Pengalaman -->
+  <!-- 4. SPLIT: visual kiri + teks kanan (profil & pengalaman) -->
+  <section class="split section" id="profil">
+    <div class="split-visual reveal">
+      <img src="assets/pantai.jpg" alt="Foto kegiatan" loading="lazy">
+      <div class="split-visual-glow"></div>
+    </div>
+    <div class="split-text">
+      <div class="section-head reveal">
+        <span class="section-index">02</span>
+        <h2>Tentang<br>Saya</h2>
+      </div>
+      <p class="split-big reveal">Nama lengkap, latar belakang, dan cerita singkat perjalanan hidup Anda.</p>
+      <p class="split-sub reveal">Detail pribadi: tempat/tanggal lahir, pendidikan, domisili. Pengalaman, tools yang digunakan, dan filosofi kerja.</p>
+    </div>
+  </section>
+
+  <!-- 5. PENGALAMAN: timeline -->
   <section class="pengalaman section" id="pengalaman">
     <div class="section-head reveal">
       <span class="section-index">03</span>
@@ -127,28 +125,28 @@
       <div class="timeline-item reveal">
         <span class="timeline-year">2024 — Sekarang</span>
         <h3>Jabatan / Pekerjaan</h3>
-        <p>Tempat kerja, tanggung jawab, dan pencapaian selama periode ini.</p>
+        <p>Tempat kerja, tanggung jawab, dan pencapaian.</p>
       </div>
       <div class="timeline-item reveal">
         <span class="timeline-year">2022 — 2024</span>
         <h3>Jabatan / Pekerjaan</h3>
-        <p>Tempat kerja, tanggung jawab, dan pencapaian selama periode ini.</p>
+        <p>Tempat kerja, tanggung jawab, dan pencapaian.</p>
       </div>
       <div class="timeline-item reveal">
         <span class="timeline-year">2020 — 2022</span>
         <h3>Jabatan / Pekerjaan</h3>
-        <p>Tempat kerja, tanggung jawab, dan pencapaian selama periode ini.</p>
+        <p>Tempat kerja, tanggung jawab, dan pencapaian.</p>
       </div>
       <div class="timeline-item reveal">
         <span class="timeline-year">2018 — 2020</span>
         <h3>Jabatan / Pekerjaan</h3>
-        <p>Tempat kerja, tanggung jawab, dan pencapaian selama periode ini.</p>
+        <p>Tempat kerja, tanggung jawab, dan pencapaian.</p>
       </div>
     </div>
   </section>
 
-  <!-- Testimoni -->
-  <section class="testimoni section section-dark" id="testimoni">
+  <!-- 6. TESTIMONI -->
+  <section class="testimoni section" id="testimoni">
     <div class="section-head reveal">
       <span class="section-index">04</span>
       <h2>Kata<br>Mereka</h2>
@@ -169,7 +167,7 @@
     </div>
   </section>
 
-  <!-- Kontak -->
+  <!-- 7. CTA KONTAK -->
   <section class="kontak section" id="kontak">
     <p class="kontak-kicker reveal">Mau pesan atau tanya-tanya?</p>
     <a href="https://wa.me/6281234567890" target="_blank" rel="noopener" class="kontak-big reveal">Chat<br>WhatsApp<span class="dot">.</span></a>
@@ -182,12 +180,11 @@
     </div>
   </section>
 
-  <!-- Footer -->
   <footer class="footer">
     <p>© 2026 MASBRO</p>
     <a href="#top" class="back-top">Back to top ↑</a>
   </footer>
 
-  <script src="js/main.js?v=20"></script>
+  <script src="js/main.js?v=21"></script>
 </body>
 </html>
