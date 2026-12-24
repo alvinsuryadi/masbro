@@ -184,11 +184,6 @@ body::before {
   padding: 8rem 2.5rem 4rem;
   position: relative;
   background-color: #0a0a0a;
-  background-image:
-    linear-gradient(105deg, rgba(10, 10, 10, 0.78) 0%, rgba(10, 10, 10, 0.42) 50%, rgba(10, 10, 10, 0.85) 100%),
-    url("../assets/logo-light.jpg");
-  background-size: cover;
-  background-position: center;
   color: #f2f2f2;
   overflow: hidden;
 }
