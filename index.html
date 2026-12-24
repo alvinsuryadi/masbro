@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="MASBRO — Creative Portfolio">
-  <title>MASBRO — Creative Portfolio</title>
+  <meta name="description" content="Profil MASBRO — Tentang, jual beli online, pengalaman, dan testimoni">
+  <title>MASBRO — Profil</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -24,10 +24,11 @@
   <header class="nav" id="nav">
     <a href="#top" class="nav-logo">MASBRO<span>©</span></a>
     <nav class="nav-menu">
-      <a href="#works">Works</a>
-      <a href="#about">About</a>
-      <a href="#services">Services</a>
-      <a href="#contact" class="nav-cta">Let's Talk</a>
+      <a href="#profil">Profil</a>
+      <a href="#jualan">Jualan</a>
+      <a href="#pengalaman">Pengalaman</a>
+      <a href="#testimoni">Testimoni</a>
+      <a href="#kontak" class="nav-cta">Hubungi</a>
     </nav>
     <button class="nav-burger" id="navBurger" aria-label="Menu">
       <span></span><span></span>
@@ -36,136 +37,156 @@
 
   <!-- Hero -->
   <section class="hero" id="top">
-    <p class="hero-tag reveal">Creative Developer & Designer</p>
-    <h1 class="hero-title">
-      <span class="line"><span>MAS</span></span>
-      <span class="line"><span>BRO<span class="dot">.</span></span></span>
-    </h1>
-    <div class="hero-meta">
-      <p class="reveal">Membangun pengalaman digital yang berani,<br>bermain dengan tipografi & interaksi.</p>
-      <a href="#works" class="scroll-hint reveal">
-        <span>Scroll</span>
-        <svg width="16" height="24" viewBox="0 0 16 24" fill="none"><path d="M8 0v20M3 15l5 5 5-5" stroke="currentColor" stroke-width="2"/></svg>
-      </a>
+    <div class="hero-inner">
+      <div class="hero-text">
+        <p class="hero-tag reveal">Halo, saya</p>
+        <h1 class="hero-title">
+          <span class="line"><span>MAS</span></span>
+          <span class="line"><span>BRO<span class="dot">.</span></span></span>
+        </h1>
+        <p class="hero-desc reveal">Deskripsi singkat — siapa Anda dan apa yang Anda tawarkan.</p>
+      </div>
+      <div class="hero-photo reveal">
+        <img src="assets/denganistri.jpg" alt="Foto profil" loading="eager">
+      </div>
     </div>
+    <a href="#profil" class="scroll-hint reveal">
+      <span>Scroll</span>
+      <svg width="16" height="24" viewBox="0 0 16 24" fill="none"><path d="M8 0v20M3 15l5 5 5-5" stroke="currentColor" stroke-width="2"/></svg>
+    </a>
   </section>
 
-  <!-- Marquee -->
-  <div class="marquee" aria-hidden="true">
-    <div class="marquee-track">
-      <span>Web Design ✦ Development ✦ Branding ✦ UI/UX ✦ Motion ✦&nbsp;</span>
-      <span>Web Design ✦ Development ✦ Branding ✦ UI/UX ✦ Motion ✦&nbsp;</span>
-    </div>
-  </div>
-
-  <!-- Works -->
-  <section class="works section" id="works">
+  <!-- Profil -->
+  <section class="profil section" id="profil">
     <div class="section-head reveal">
       <span class="section-index">01</span>
-      <h2>Selected<br>Works</h2>
+      <h2>Tentang<br>Saya</h2>
     </div>
-    <div class="works-grid">
-      <a href="#" class="work-card reveal">
-        <div class="work-thumb work-1"><span>Proj 01</span></div>
-        <div class="work-info">
-          <h3>Project Name</h3>
-          <p>Web Development — 2025</p>
-        </div>
-      </a>
-      <a href="#" class="work-card reveal">
-        <div class="work-thumb work-2"><span>Proj 02</span></div>
-        <div class="work-info">
-          <h3>Project Name</h3>
-          <p>Branding — 2025</p>
-        </div>
-      </a>
-      <a href="#" class="work-card reveal">
-        <div class="work-thumb work-3"><span>Proj 03</span></div>
-        <div class="work-info">
-          <h3>Project Name</h3>
-          <p>UI/UX Design — 2024</p>
-        </div>
-      </a>
-      <a href="#" class="work-card reveal">
-        <div class="work-thumb work-4"><span>Proj 04</span></div>
-        <div class="work-info">
-          <h3>Project Name</h3>
-          <p>Development — 2024</p>
-        </div>
-      </a>
+    <div class="profil-body">
+      <p class="profil-big reveal">
+        Paragraf pembuka tentang diri Anda — latar belakang, kepribadian, dan hal yang paling Anda cintai.
+      </p>
+      <div class="profil-cols">
+        <p class="reveal">Detail pribadi: nama lengkap, tempat/tanggal lahir, pendidikan, domisili, dan kontak.</p>
+        <p class="reveal">Cerita singkat perjalanan hidup, hobi, dan apa yang sedang Anda kerjakan sekarang.</p>
+      </div>
+      <div class="profil-foto reveal">
+        <img src="assets/pantai.jpg" alt="Foto kegiatan" loading="lazy">
+      </div>
     </div>
   </section>
 
-  <!-- About -->
-  <section class="about section" id="about">
+  <!-- Jualan -->
+  <section class="jualan section section-dark" id="jualan">
     <div class="section-head reveal">
       <span class="section-index">02</span>
-      <h2>About<br>Me</h2>
+      <h2>Jual<br>Beli</h2>
     </div>
-    <div class="about-body">
-      <p class="about-big reveal">
-        Saya adalah creative developer yang passionate tentang desain, kode, dan detail kecil yang membuat perbedaan.
-      </p>
-      <div class="about-cols">
-        <p class="reveal">Ganti paragraf ini dengan bio asli — siapa Anda, apa yang Anda kerjakan, dan apa yang membuat Anda unik.</p>
-        <p class="reveal">Pengalaman, tools yang digunakan sehari-hari, dan filosofi kerja Anda bisa ditulis di sini.</p>
-      </div>
-      <div class="about-photos reveal">
-        <figure class="photo photo-1">
-          <img src="assets/denganistri.jpg" alt="Foto Alvin" loading="lazy">
-        </figure>
-        <figure class="photo photo-2">
-          <img src="assets/pantai.jpg" alt="Foto di pantai" loading="lazy">
-        </figure>
-      </div>
+    <p class="section-sub reveal">Produk atau jasa yang saya tawarkan — harga bisa nego.</p>
+    <div class="produk-grid">
+      <article class="produk-card reveal">
+        <div class="produk-thumb">Produk 1</div>
+        <div class="produk-info">
+          <h3>Nama Produk</h3>
+          <p>Deskripsi singkat produk/jasa.</p>
+          <span class="produk-harga">Rp XXX</span>
+        </div>
+      </article>
+      <article class="produk-card reveal">
+        <div class="produk-thumb">Produk 2</div>
+        <div class="produk-info">
+          <h3>Nama Produk</h3>
+          <p>Deskripsi singkat produk/jasa.</p>
+          <span class="produk-harga">Rp XXX</span>
+        </div>
+      </article>
+      <article class="produk-card reveal">
+        <div class="produk-thumb">Produk 3</div>
+        <div class="produk-info">
+          <h3>Nama Produk</h3>
+          <p>Deskripsi singkat produk/jasa.</p>
+          <span class="produk-harga">Rp XXX</span>
+        </div>
+      </article>
+      <article class="produk-card reveal">
+        <div class="produk-thumb">Produk 4</div>
+        <div class="produk-info">
+          <h3>Nama Produk</h3>
+          <p>Deskripsi singkat produk/jasa.</p>
+          <span class="produk-harga">Rp XXX</span>
+        </div>
+      </article>
     </div>
   </section>
 
-  <!-- Services -->
-  <section class="services section" id="services">
+  <!-- Pengalaman -->
+  <section class="pengalaman section" id="pengalaman">
     <div class="section-head reveal">
       <span class="section-index">03</span>
-      <h2>What I<br>Do</h2>
+      <h2>Pengalaman<br>&amp; Pekerjaan</h2>
     </div>
-    <ul class="services-list">
-      <li class="reveal">
-        <span class="service-num">/01</span>
-        <h3>Web Development</h3>
-        <p>Website & web app yang cepat, responsif, dan enak dipakai.</p>
-      </li>
-      <li class="reveal">
-        <span class="service-num">/02</span>
-        <h3>UI/UX Design</h3>
-        <p>Desain antarmuka yang bersih, modern, dan berpusat pada user.</p>
-      </li>
-      <li class="reveal">
-        <span class="service-num">/03</span>
-        <h3>Branding</h3>
-        <p>Identitas visual yang konsisten dari logo sampai website.</p>
-      </li>
-      <li class="reveal">
-        <span class="service-num">/04</span>
-        <h3>Motion & Interaction</h3>
-        <p>Animasi dan interaksi halus yang membuat website terasa hidup.</p>
-      </li>
-    </ul>
+    <div class="timeline">
+      <div class="timeline-item reveal">
+        <span class="timeline-year">2024 — Sekarang</span>
+        <h3>Jabatan / Pekerjaan</h3>
+        <p>Tempat kerja, tanggung jawab, dan pencapaian selama periode ini.</p>
+      </div>
+      <div class="timeline-item reveal">
+        <span class="timeline-year">2022 — 2024</span>
+        <h3>Jabatan / Pekerjaan</h3>
+        <p>Tempat kerja, tanggung jawab, dan pencapaian selama periode ini.</p>
+      </div>
+      <div class="timeline-item reveal">
+        <span class="timeline-year">2020 — 2022</span>
+        <h3>Jabatan / Pekerjaan</h3>
+        <p>Tempat kerja, tanggung jawab, dan pencapaian selama periode ini.</p>
+      </div>
+      <div class="timeline-item reveal">
+        <span class="timeline-year">2018 — 2020</span>
+        <h3>Jabatan / Pekerjaan</h3>
+        <p>Tempat kerja, tanggung jawab, dan pencapaian selama periode ini.</p>
+      </div>
+    </div>
   </section>
 
-  <!-- Contact -->
-  <section class="contact section" id="contact">
-    <p class="contact-kicker reveal">Punya proyek?</p>
-    <a href="mailto:halo@example.com" class="contact-big reveal">Mari<br>Bicara<span class="dot">.</span></a>
-    <div class="contact-links reveal">
-      <a href="mailto:halo@example.com">Email</a>
+  <!-- Testimoni -->
+  <section class="testimoni section section-dark" id="testimoni">
+    <div class="section-head reveal">
+      <span class="section-index">04</span>
+      <h2>Kata<br>Mereka</h2>
+    </div>
+    <div class="testimoni-grid">
+      <blockquote class="testimoni-card reveal">
+        <p>"Testimoni dari pelanggan/kenalan tentang produk atau jasa yang diberikan."</p>
+        <footer>— Nama Pelanggan, Kota</footer>
+      </blockquote>
+      <blockquote class="testimoni-card reveal">
+        <p>"Testimoni kedua — pengalaman bertransaksi, pelayanan, dan hasilnya."</p>
+        <footer>— Nama Pelanggan, Kota</footer>
+      </blockquote>
+      <blockquote class="testimoni-card reveal">
+        <p>"Testimoni ketiga — rekomendasi dan kesan setelah menggunakan jasa."</p>
+        <footer>— Nama Pelanggan, Kota</footer>
+      </blockquote>
+    </div>
+  </section>
+
+  <!-- Kontak -->
+  <section class="kontak section" id="kontak">
+    <p class="kontak-kicker reveal">Mau pesan atau tanya-tanya?</p>
+    <a href="https://wa.me/6281234567890" target="_blank" rel="noopener" class="kontak-big reveal">Chat<br>WhatsApp<span class="dot">.</span></a>
+    <div class="kontak-links reveal">
+      <a href="https://wa.me/6281234567890" target="_blank" rel="noopener">WhatsApp</a>
+      <a href="mailto:email@example.com">Email</a>
       <a href="https://instagram.com/username" target="_blank" rel="noopener">Instagram</a>
-      <a href="https://github.com/username" target="_blank" rel="noopener">GitHub</a>
-      <a href="https://linkedin.com/in/username" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://shopee.co.id/username" target="_blank" rel="noopener">Shopee</a>
+      <a href="https://tokopedia.com/username" target="_blank" rel="noopener">Tokopedia</a>
     </div>
   </section>
 
   <!-- Footer -->
   <footer class="footer">
-    <p>© 2026 MASBRO — Dibuat dengan ♥</p>
+    <p>© 2026 MASBRO</p>
     <a href="#top" class="back-top">Back to top ↑</a>
   </footer>
 
