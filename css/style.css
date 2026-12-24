@@ -179,25 +179,38 @@ body::before {
   position: relative;
 }
 
-.hero-inner {
-  display: grid;
-  grid-template-columns: 1.2fr 1fr;
-  gap: 3rem;
-  align-items: center;
+.hero-text {
   max-width: 1400px;
   margin: 0 auto;
   width: 100%;
+  position: relative;
+  z-index: 2;
 }
 
-.hero-text { order: 1; }
-.hero-photo { order: 2; }
+.hero-title-wrap {
+  position: relative;
+  display: inline-block;
+}
 
-.hero-photo img {
-  width: 100%;
-  aspect-ratio: 4 / 5;
-  object-fit: cover;
-  border-radius: 20px;
-  display: block;
+.hero-cutout {
+  position: absolute;
+  right: -8%;
+  top: 50%;
+  transform: translateY(-50%) rotate(-5deg);
+  width: min(34vw, 420px);
+  height: auto;
+  z-index: 3;
+  filter:
+    drop-shadow(3px 0 0 #f2f2f2) drop-shadow(-3px 0 0 #f2f2f2)
+    drop-shadow(0 3px 0 #f2f2f2) drop-shadow(0 -3px 0 #f2f2f2)
+    drop-shadow(3px 3px 0 #f2f2f2) drop-shadow(-3px -3px 0 #f2f2f2)
+    drop-shadow(3px -3px 0 #f2f2f2) drop-shadow(-3px 3px 0 #f2f2f2);
+  animation: cutoutIn 0.9s cubic-bezier(0.16, 1, 0.3, 1) 0.6s both;
+}
+
+@keyframes cutoutIn {
+  from { transform: translateY(-50%) rotate(-5deg) scale(0); opacity: 0; }
+  to   { transform: translateY(-50%) rotate(-5deg) scale(1); opacity: 1; }
 }
 
 .hero-tag {
@@ -768,10 +781,8 @@ body.loaded .hero-title .line > span { transform: translateY(0); }
   .nav-cta { font-size: 1rem; }
   .nav-burger { display: flex; z-index: 101; }
   .section { padding: 4rem 1.5rem; }
-  .hero { padding: 7rem 1.5rem 3rem; }
-  .hero-inner { grid-template-columns: 1fr; gap: 2rem; }
-  .hero-photo { order: -1; }
-  .hero-photo img { aspect-ratio: 16 / 10; }
+  .hero { padding: 6rem 1.5rem 3rem; }
+  .hero-cutout { width: 52vw; right: -4%; }
   .profil-cols { grid-template-columns: 1fr; gap: 1.5rem; }
   .kontak { padding: 5rem 1.5rem; }
   .works-grid { grid-template-columns: 1fr; }
