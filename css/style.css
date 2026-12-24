@@ -217,10 +217,10 @@ body::before {
 
 .hero-cutout {
   position: absolute;
-  right: 12%;
-  top: 60%;
+  right: 6%;
+  top: 52%;
   transform: translateY(-50%) rotate(-2deg);
-  height: 75vh;
+  height: 68vh;
   width: auto;
   z-index: 3;
   filter: sepia(0.45) hue-rotate(-48deg) saturate(1.5) brightness(0.95) drop-shadow(0 20px 35px rgba(0, 0, 0, 0.55));
@@ -773,6 +773,65 @@ body.loaded .hero-title .line > span { transform: translateY(0); }
 
 .kontak-links a:hover { color: var(--accent); border-color: var(--accent); }
 
+/* ---------- Intro ---------- */
+.intro {
+  padding-top: 4rem;
+  padding-bottom: 4rem;
+}
+
+.intro-text {
+  font-family: "Space Grotesk", sans-serif;
+  font-size: clamp(1.1rem, 2.2vw, 1.6rem);
+  font-weight: 500;
+  line-height: 1.7;
+  max-width: 720px;
+  color: var(--text-light);
+}
+
+/* ---------- Split section ---------- */
+.split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  align-items: center;
+}
+
+.split-visual {
+  position: relative;
+  border-radius: 20px;
+  overflow: hidden;
+  aspect-ratio: 4 / 5;
+}
+
+.split-visual img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  filter: sepia(0.35) hue-rotate(-45deg) saturate(1.4) brightness(0.85);
+}
+
+.split-visual-glow {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at 60% 40%, rgba(220, 30, 30, 0.35) 0%, transparent 65%);
+  pointer-events: none;
+}
+
+.split-big {
+  font-family: "Space Grotesk", sans-serif;
+  font-size: clamp(1.3rem, 2.6vw, 1.9rem);
+  font-weight: 600;
+  line-height: 1.4;
+  margin-bottom: 1.5rem;
+  max-width: 560px;
+}
+
+.split-sub {
+  color: var(--text-light);
+  max-width: 520px;
+}
+
 /* ---------- Reveal animation ---------- */
 .reveal {
   opacity: 0;
@@ -814,6 +873,8 @@ body.loaded .hero-title .line > span { transform: translateY(0); }
   }
   .profil-cols { grid-template-columns: 1fr; gap: 1.5rem; }
   .kontak { padding: 5rem 1.5rem; }
+  .split { grid-template-columns: 1fr; gap: 2rem; }
+  .split-visual { aspect-ratio: 16 / 10; }
   .works-grid { grid-template-columns: 1fr; }
   .about-cols { grid-template-columns: 1fr; gap: 1.5rem; }
   .about-photos { grid-template-columns: 1fr; }
