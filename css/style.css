@@ -218,10 +218,10 @@ body::before {
 
 .hero-cutout {
   position: absolute;
-  right: 10%;
-  top: 55%;
+  right: 12%;
+  top: 60%;
   transform: translateY(-50%) rotate(-2deg);
-  height: 78vh;
+  height: 64vh;
   width: auto;
   z-index: 3;
   filter: drop-shadow(0 20px 35px rgba(0, 0, 0, 0.22));
@@ -250,7 +250,7 @@ body::before {
 
 .hero-title {
   font-family: "Space Grotesk", sans-serif;
-  font-size: clamp(3rem, 10vw, 9rem);
+  font-size: clamp(3rem, 11vw, 10rem);
   font-weight: 700;
   line-height: 0.9;
   letter-spacing: -0.03em;
