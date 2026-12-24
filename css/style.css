@@ -183,23 +183,23 @@ body::before {
   justify-content: center;
   padding: 8rem 2.5rem 4rem;
   position: relative;
-  background-color: #f4f1ea;
+  background-color: #0a0a0a;
   background-image:
-    linear-gradient(105deg, rgba(244, 241, 234, 0.95) 0%, rgba(244, 241, 234, 0.72) 50%, rgba(244, 241, 234, 0.92) 100%),
+    linear-gradient(105deg, rgba(10, 10, 10, 0.9) 0%, rgba(10, 10, 10, 0.72) 50%, rgba(10, 10, 10, 0.93) 100%),
     url("../assets/logo-light.jpg");
   background-size: cover;
   background-position: center;
-  color: #141414;
+  color: #f2f2f2;
   overflow: hidden;
 }
 
 .hero > * { position: relative; z-index: 2; }
 
 .hero .hero-tag { color: var(--accent); }
-.hero .hero-title { color: #141414; }
-.hero .hero-desc { color: #6f6a60; }
-.hero .scroll-hint { color: #141414; }
-.hero .hero-title .dot { -webkit-text-stroke-color: #141414; }
+.hero .hero-title { color: #f2f2f2; }
+.hero .hero-desc { color: #b5b0a5; }
+.hero .scroll-hint { color: #f2f2f2; }
+.hero .hero-title .dot { -webkit-text-stroke-color: #f2f2f2; }
 
 .hero-text {
   width: 100%;
@@ -221,7 +221,7 @@ body::before {
   right: 4%;
   top: 50%;
   transform: translateY(-50%) rotate(-2deg);
-  height: 92vh;
+  height: 105vh;
   width: auto;
   z-index: 3;
   filter: drop-shadow(0 20px 35px rgba(0, 0, 0, 0.22));
