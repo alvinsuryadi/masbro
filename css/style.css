@@ -1,10 +1,11 @@
 :root {
-  --bg: #f2efe9;
-  --bg-dark: #141414;
-  --text: #141414;
-  --text-light: #6b675f;
-  --accent: #c8f04a;
-  --border: #d8d4c8;
+  --bg: #141414;
+  --bg-dark: #0a0a0a;
+  --card: #1c1c1c;
+  --text: #f2f2f2;
+  --text-light: #8f8f8f;
+  --accent: #ff3131;
+  --border: #2a2a2a;
 }
 
 * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -19,7 +20,18 @@ body {
   overflow-x: hidden;
 }
 
-::selection { background: var(--accent); color: var(--text); }
+::selection { background: var(--accent); color: #0a0a0a; }
+
+/* Subtle grain texture */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1;
+  opacity: 0.05;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
 
 /* ---------- Preloader ---------- */
 .preloader {
@@ -82,8 +94,9 @@ body {
 }
 
 .nav.scrolled {
-  background: rgba(242, 239, 233, 0.85);
+  background: rgba(10, 10, 10, 0.85);
   backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border);
 }
 
 .nav-logo {
@@ -124,14 +137,17 @@ body {
 .nav-menu a:not(.nav-cta):hover::after { width: 100%; }
 
 .nav-cta {
-  background: var(--text);
-  color: var(--bg) !important;
+  background: var(--accent);
+  color: #0a0a0a !important;
   padding: 0.6rem 1.4rem;
-  border-radius: 999px;
-  transition: background 0.3s;
+  border-radius: 4px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  transition: background 0.3s, transform 0.2s;
 }
 
-.nav-cta:hover { background: var(--accent); color: var(--text) !important; }
+.nav-cta:hover { background: var(--text); transform: translateY(-2px); }
 
 .nav-burger {
   display: none;
@@ -466,7 +482,7 @@ body.loaded .hero-title .line > span { transform: translateY(0); }
 }
 
 .back-top {
-  color: var(--bg);
+  color: var(--text);
   text-decoration: none;
   transition: color 0.3s;
 }
@@ -539,8 +555,8 @@ body.loaded .hero-title .line > span { transform: translateY(0); }
 }
 
 .produk-card {
-  background: #1f1f1f;
-  border: 1px solid #2c2c2c;
+  background: var(--card);
+  border: 1px solid var(--border);
   border-radius: 16px;
   overflow: hidden;
   transition: transform 0.3s, border-color 0.3s;
@@ -636,8 +652,8 @@ body.loaded .hero-title .line > span { transform: translateY(0); }
 }
 
 .testimoni-card {
-  background: #1f1f1f;
-  border: 1px solid #2c2c2c;
+  background: var(--card);
+  border: 1px solid var(--border);
   border-radius: 16px;
   padding: 2rem;
   display: flex;
@@ -683,10 +699,10 @@ body.loaded .hero-title .line > span { transform: translateY(0); }
   transition: color 0.3s;
 }
 
-.kontak-big:hover { color: var(--primary, #25D366); }
+.kontak-big:hover { color: var(--accent); }
 
 .kontak-big .dot {
-  color: #25D366;
+  color: var(--accent);
   -webkit-text-stroke: 2px var(--text);
 }
 
@@ -707,7 +723,7 @@ body.loaded .hero-title .line > span { transform: translateY(0); }
   transition: color 0.3s, border-color 0.3s;
 }
 
-.kontak-links a:hover { color: #25D366; border-color: #25D366; }
+.kontak-links a:hover { color: var(--accent); border-color: var(--accent); }
 
 /* ---------- Reveal animation ---------- */
 .reveal {
@@ -750,3 +766,22 @@ body.loaded .hero-title .line > span { transform: translateY(0); }
   .services-list p { text-align: left; justify-self: start; }
   .footer { flex-direction: column; gap: 1rem; text-align: center; }
 }
+
+/* Display font — streetwear vibe (paling akhir agar menang cascade) */
+.hero-title,
+.section-head h2,
+.kontak-big,
+.nav-logo,
+.preloader-text,
+.timeline-item h3,
+.produk-info h3,
+.hero-tag,
+.section-index {
+  font-family: "Anton", "Space Grotesk", sans-serif;
+  letter-spacing: 0.02em;
+}
+
+.section-index { color: var(--accent); }
+.hero-title { text-transform: uppercase; }
+.kontak-big { text-transform: uppercase; }
+.section-head h2 { text-transform: uppercase; }
