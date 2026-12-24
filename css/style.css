@@ -188,18 +188,24 @@ body::before {
 }
 
 .hero-title-wrap {
+  display: flex;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  row-gap: 1rem;
   position: relative;
-  display: inline-block;
 }
 
+.hero-title { flex-shrink: 0; }
+
 .hero-cutout {
-  position: absolute;
-  right: 0;
-  top: 58%;
-  transform: translateY(-50%) rotate(-4deg);
-  width: min(30vw, 360px);
-  height: auto;
+  flex-shrink: 0;
+  height: clamp(200px, 40vh, 360px);
+  width: auto;
+  margin-left: -110px;
+  margin-bottom: -10px;
+  position: relative;
   z-index: 3;
+  transform: rotate(-4deg);
   filter:
     drop-shadow(3px 0 0 #f2f2f2) drop-shadow(-3px 0 0 #f2f2f2)
     drop-shadow(0 3px 0 #f2f2f2) drop-shadow(0 -3px 0 #f2f2f2)
@@ -209,8 +215,8 @@ body::before {
 }
 
 @keyframes cutoutIn {
-  from { transform: translateY(-50%) rotate(-4deg) scale(0); opacity: 0; }
-  to   { transform: translateY(-50%) rotate(-4deg) scale(1); opacity: 1; }
+  from { transform: rotate(-4deg) scale(0); opacity: 0; }
+  to   { transform: rotate(-4deg) scale(1); opacity: 1; }
 }
 
 .hero-tag {
@@ -782,7 +788,7 @@ body.loaded .hero-title .line > span { transform: translateY(0); }
   .nav-burger { display: flex; z-index: 101; }
   .section { padding: 4rem 1.5rem; }
   .hero { padding: 6rem 1.5rem 3rem; }
-  .hero-cutout { width: 46vw; right: 0; top: 60%; }
+  .hero-cutout { height: 30vh; margin-left: -40px; margin-bottom: 0; }
   .profil-cols { grid-template-columns: 1fr; gap: 1.5rem; }
   .kontak { padding: 5rem 1.5rem; }
   .works-grid { grid-template-columns: 1fr; }
