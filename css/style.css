@@ -190,8 +190,10 @@ body::before {
 .hero-title-wrap {
   display: flex;
   align-items: center;
+  justify-content: space-between;
   gap: 2rem;
   flex-wrap: wrap;
+  width: 100%;
   position: relative;
 }
 
@@ -199,7 +201,7 @@ body::before {
 
 .hero-cutout {
   flex-shrink: 0;
-  height: clamp(280px, 55vh, 540px);
+  height: clamp(320px, 60vh, 580px);
   width: auto;
   position: relative;
   z-index: 3;
@@ -234,7 +236,7 @@ body::before {
 
 .hero-title {
   font-family: "Space Grotesk", sans-serif;
-  font-size: clamp(2rem, 8vw, 6.5rem);
+  font-size: clamp(3rem, 10vw, 9rem);
   font-weight: 700;
   line-height: 0.9;
   letter-spacing: -0.03em;
