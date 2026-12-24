@@ -180,8 +180,6 @@ body::before {
 }
 
 .hero-text {
-  max-width: 1400px;
-  margin: 0 auto;
   width: 100%;
   position: relative;
   z-index: 2;
