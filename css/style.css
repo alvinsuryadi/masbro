@@ -221,7 +221,7 @@ body::before {
   right: 12%;
   top: 60%;
   transform: translateY(-50%) rotate(-2deg);
-  height: 64vh;
+  height: 75vh;
   width: auto;
   z-index: 3;
   filter: drop-shadow(0 20px 35px rgba(0, 0, 0, 0.22));
